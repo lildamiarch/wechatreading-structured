@@ -1,0 +1,22 @@
+.setting-item-control button.wrs-danger-button {
+  background-color: #c73741;
+  border-color: #c73741;
+  color: #ffffff;
+}
+
+.setting-item-control button.wrs-danger-button:hover,
+.setting-item-control button.wrs-danger-button:focus {
+  background-color: #a92d36;
+  border-color: #a92d36;
+  color: #ffffff;
+}
+
+.wrs-category-major {
+  border-top: 1px solid var(--background-modifier-border);
+  margin-top: 12px;
+  padding-top: 8px;
+}
+
+.wrs-category-major h4 {
+  margin: 8px 0;
+}

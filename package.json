@@ -1,0 +1,24 @@
+{
+  "name": "wechatreading-structured",
+  "version": "0.3.8",
+  "description": "Sync WeChat Reading notes into structured Markdown by chapter and section.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "wechatreading",
+    "highlights"
+  ],
+  "author": "lin",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.11",
+    "esbuild": "^0.25.12",
+    "obsidian": "^1.6.7",
+    "tslib": "^2.6.3",
+    "typescript": "^5.5.3"
+  }
+}

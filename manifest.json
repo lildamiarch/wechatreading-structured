@@ -1,0 +1,10 @@
+{
+  "id": "wechatreading-structured",
+  "name": "WeChat Reading Structured",
+  "version": "0.3.8",
+  "minAppVersion": "1.5.0",
+  "description": "Sync WeChat Reading highlights into chapter-structured Markdown with your own category system.",
+  "author": "lin",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
